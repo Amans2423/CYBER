@@ -1,196 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Class 9 – All Units Practice</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class IX IT | Three-Chapter Practice Quiz</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#f4f6fb;color:#172033}
-header{background:linear-gradient(135deg,#3157d5,#6c42d8);color:#fff;text-align:center;padding:38px 18px}
-header h1{margin:0 0 8px;font-size:34px} header p{margin:0;opacity:.92}
-.container{max-width:1050px;margin:30px auto;padding:0 18px}
-.panel{display:none}.panel.active{display:block}
-.home{text-align:center}.home h2{margin-bottom:5px}
-.small{color:#667089;font-size:14px}
-.unit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:24px}
-.unit-btn{border:0;border-radius:18px;padding:27px 18px;background:#fff;box-shadow:0 10px 30px rgba(20,30,60,.10);font-size:19px;font-weight:700;cursor:pointer;transition:.2s}
-.unit-btn:hover{transform:translateY(-4px)}
-.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
-.back,.secondary{border:0;border-radius:10px;padding:10px 15px;background:#e8ecf5;color:#26324a;font-weight:700;cursor:pointer}
-.options{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.practice-option{border:1px solid #e2e6ef;border-radius:18px;background:#fff;padding:30px;text-align:left;font-size:20px;font-weight:750;cursor:pointer;box-shadow:0 10px 30px rgba(20,30,60,.09)}
-.practice-option:hover{border-color:#3157d5}
-.card{background:#fff;border:1px solid #e2e6ef;border-radius:18px;padding:25px;box-shadow:0 10px 30px rgba(20,30,60,.09)}
-.progress{height:9px;background:#e5e8f0;border-radius:99px;overflow:hidden;margin:10px 0 20px}
-.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#3157d5,#6c42d8)}
-.question{font-size:20px;font-weight:750;line-height:1.5}
-.answers{display:grid;gap:12px;margin-top:20px}
-.answer{border:2px solid #e1e5ee;background:#fff;border-radius:12px;padding:15px;text-align:left;font-size:16px;cursor:pointer}
-.answer:hover{border-color:#3157d5}
-.answer.correct{border-color:#16834b;background:#eaf8f0;color:#126a3e}
-.answer.wrong{border-color:#d43b3b;background:#fff0f0;color:#a52a2a}
-.feedback{min-height:25px;margin-top:15px;font-weight:750}
-.controls{display:flex;justify-content:space-between;margin-top:20px}
-.next{border:0;border-radius:10px;padding:11px 18px;background:#3157d5;color:#fff;font-weight:750;cursor:pointer}
-.next:disabled{opacity:.45;cursor:not-allowed}
-.desc-list{display:grid;gap:14px}
-.desc-item{background:#fff;border:1px solid #e1e5ee;border-radius:14px;padding:18px}
-.desc-item b{display:block;line-height:1.5}
-.score{text-align:center;padding:20px}.score h2{font-size:30px}
-@media(max-width:650px){.options{grid-template-columns:1fr}header h1{font-size:27px}}
-</style>
-</head>
-<body>
-<header>
-<h1>Class 9 – Practice Hub</h1>
-<p>Communication Skills • ICT Skills • Digital Documentation • Self-Management</p>
-</header>
+:root{--bg:#f4f7fb;--card:#fff;--ink:#172033;--muted:#637087;--accent:#3157d5;--accent2:#11a6a0;--line:#dfe6f1;--good:#147d43;--bad:#b42318}*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(135deg,#edf3ff,#f8fbff 55%,#e8f8f6);color:var(--ink);line-height:1.55}.hero{background:#18264b;color:#fff;padding:32px 18px 28px;text-align:center}.hero h1{margin:0 0 8px;font-size:clamp(1.7rem,4vw,2.5rem)}.hero p{margin:0;color:#dbe6ff}.wrap{max-width:1050px;margin:22px auto;padding:0 14px}.student,.chapter,.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:18px;box-shadow:0 8px 24px #23395b0c}label{font-weight:700;font-size:.92rem;display:block;margin-bottom:5px}input,select{width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:9px;font-size:1rem;background:#fff}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.tab,.btn{border:0;border-radius:9px;padding:10px 15px;background:#e7edff;color:#203b99;font-weight:700;cursor:pointer}.tab.active,.btn.primary{background:var(--accent);color:#fff}.btn.secondary{background:#e8f7f5;color:#086a66}.chapter h2{margin:0 0 5px}.sub{color:var(--muted);margin-top:0}.stats{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.pill{padding:6px 10px;background:#f0f4fa;border-radius:30px;font-size:.88rem;color:#42516a}.section-title{border-bottom:1px solid var(--line);padding-bottom:8px;margin-top:26px}.mcq{padding:15px 0;border-bottom:1px dashed var(--line)}.mcq:last-child{border:0}.mcq h4{margin:0 0 10px}.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px}.opt{display:flex;gap:8px;align-items:flex-start;padding:10px;border:1px solid var(--line);border-radius:9px;cursor:pointer;font-weight:400}.opt input{width:auto;margin-top:4px}.opt.correct{border-color:#4ab47a;background:#edfff4}.opt.wrong{border-color:#f08b84;background:#fff2f1}.feedback{font-size:.9rem;margin-top:8px;font-weight:700}.written{padding:15px 0;border-bottom:1px dashed var(--line)}.written:last-child{border:0}.written summary{cursor:pointer;font-weight:700}.written h4{margin:0 0 10px}.student-answer{width:100%;display:block;resize:vertical;min-height:76px;padding:12px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;margin:10px 0 12px;background:#fff;color:var(--ink)}.answer{margin-top:10px;padding:12px;background:#f3f7ff;border-left:4px solid var(--accent);border-radius:6px}.scorebox{position:sticky;bottom:8px;background:#17264b;color:white;border-radius:12px;padding:12px 16px;display:flex;justify-content:space-between;gap:12px;align-items:center;box-shadow:0 5px 18px #17264b30;z-index:5}.scorebox span{font-weight:700}.hide{display:none}.foot{text-align:center;color:var(--muted);font-size:.9rem;padding:10px 0 28px}.note{font-size:.9rem;color:var(--muted)}@media(max-width:600px){.student,.chapter,.panel{padding:14px}.scorebox{align-items:flex-start;flex-direction:column}}
 
-<div class="container">
-<section id="home" class="panel active">
-<div class="home">
-<h2>Select a Unit</h2>
-<p class="small">Choose a unit to practise all MCQs or descriptive questions.</p>
-</div>
-<div class="unit-grid" id="unitGrid"></div>
-</section>
+/* Modern, mobile-first practice hub inspired by the linked Class IX practice site */
+:root{--bg:#f4f7fc;--card:#ffffff;--ink:#18243b;--muted:#68758b;--accent:#315bd6;--accent2:#12a6a0;--line:#e2e8f2;--good:#16804a;--bad:#c43c43;--navy:#101d3b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+.hero{background:linear-gradient(135deg,#101d3b 0%,#1b3470 62%,#2455a8 100%);color:white;padding:30px 18px 34px;text-align:left;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #ffffff20;border-radius:50%;right:-65px;top:-105px;box-shadow:0 0 0 25px #ffffff08,0 0 0 55px #ffffff06;pointer-events:none}.hero-inner{max-width:1080px;margin:auto;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#ffffff15;border:1px solid #ffffff26;padding:6px 10px;border-radius:999px;font-size:.78rem;font-weight:750;letter-spacing:.06em;text-transform:uppercase;color:#dbe7ff}.eyebrow-dot{width:7px;height:7px;background:#54e0c5;border-radius:50%}.hero h1{margin:14px 0 7px;font-size:clamp(1.55rem,4vw,2.35rem);line-height:1.15;letter-spacing:-.035em}.hero p{margin:0;max-width:670px;color:#d5e1fb;font-size:1rem}.wrap{max-width:1080px;margin:0 auto;padding:22px 16px 90px}.note{font-size:.91rem;color:var(--muted);line-height:1.55}.intro{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin:4px 0 20px}.intro h2{font-size:1.2rem;margin:0 0 4px;letter-spacing:-.02em}.intro p{margin:0}.hub-label{font-size:.75rem;font-weight:800;color:var(--accent);letter-spacing:.09em;text-transform:uppercase;margin:0 0 8px}.tabs{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 16px}.tab,.btn{border:1px solid var(--line);border-radius:12px;padding:12px 15px;background:#fff;color:#34435e;font-weight:750;cursor:pointer;transition:transform .15s,border-color .15s,background .15s;min-height:44px;font:inherit;font-weight:750}.tab:hover,.btn:hover{border-color:#9eb4f3;transform:translateY(-1px)}.tab.active,.btn.primary{background:var(--accent);border-color:var(--accent);color:white;box-shadow:0 5px 14px #315bd62a}.btn.secondary{background:#edf3ff;color:#2448a4;border-color:#d9e4ff}.chapter,.panel,.student{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,3vw,26px);margin-bottom:18px;box-shadow:0 10px 32px #243d6509}.chapter h2{margin:0 0 6px;font-size:clamp(1.25rem,3vw,1.7rem);letter-spacing:-.025em;line-height:1.25}.sub{color:var(--muted);margin:0 0 20px}.part-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0 22px}.part-tabs .tab{min-height:94px;text-align:left;white-space:normal;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;padding:14px;background:#f7f9fd;border-color:#e7ecf5;color:#24324b}.part-tabs .tab:before{font-size:1.2rem;line-height:1.2}.part-tabs .tab[data-part="mcq"]:before{content:"✓"}.part-tabs .tab[data-part="short"]:before{content:"✎"}.part-tabs .tab[data-part="long"]:before{content:"▤"}.part-tabs .tab.active{background:#edf2ff;border:1.5px solid #9eb5ff;color:#2349b4;box-shadow:none}.part-tabs .tab:after{font-size:.78rem;font-weight:550;color:var(--muted)}.part-tabs .tab[data-part="mcq"]:after{content:"15 questions"}.part-tabs .tab[data-part="short"]:after{content:"5 questions"}.part-tabs .tab[data-part="long"]:after{content:"5 questions"}.section-title{border-bottom:1px solid var(--line);padding-bottom:8px;margin-top:26px}.mcq-list,.written-list{display:grid;gap:12px}.mcq{padding:17px;border:1px solid var(--line);border-radius:15px;background:#fff;box-shadow:0 3px 12px #243d6505}.mcq h4,.written h4{margin:0 0 13px;font-size:1rem;line-height:1.5;font-weight:750}.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.opt{display:flex;gap:10px;align-items:flex-start;padding:12px;border:1px solid #e2e8f2;border-radius:12px;cursor:pointer;font-weight:500;background:#fbfcff;min-width:0;line-height:1.4}.opt:hover{border-color:#a7baf0;background:#f4f7ff}.opt input{width:17px;height:17px;flex:0 0 auto;margin:2px 0 0;accent-color:var(--accent)}.opt.correct{border-color:#70c99a;background:#edfff4}.opt.wrong{border-color:#ee9a9e;background:#fff1f2}.feedback{font-size:.91rem;margin-top:12px;font-weight:750;min-height:1.2em}.written{padding:17px;border:1px solid var(--line);border-radius:15px;background:#fff}.written h4{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap}.pill{padding:4px 9px;background:#edf2ff;border-radius:999px;font-size:.75rem;color:#3152ad;white-space:nowrap}.student-answer{width:100%;display:block;resize:vertical;min-height:100px;padding:12px;border:1px solid #d5deeb;border-radius:12px;font:inherit;margin:12px 0;background:#fbfcff;color:var(--ink);outline:none}.student-answer:focus{border-color:#7c9bf0;box-shadow:0 0 0 3px #315bd618}.written details{margin-top:8px;border-top:1px solid #edf0f6;padding-top:11px}.written summary{cursor:pointer;font-weight:750;color:#2e50ad;min-height:32px;display:flex;align-items:center}.answer{margin-top:10px;padding:14px;background:#f1f6ff;border-left:4px solid var(--accent);border-radius:10px;color:#283955}.scorebox{position:sticky;bottom:10px;background:#142447;color:white;border:1px solid #ffffff1a;border-radius:16px;padding:12px 14px;display:flex;justify-content:space-between;gap:12px;align-items:center;box-shadow:0 10px 30px #0c1c3d30;z-index:5}.scorebox span{font-weight:800}.foot{text-align:center;color:var(--muted);font-size:.85rem;padding:18px 0 0}.hide{display:none!important}button:focus-visible,summary:focus-visible{outline:3px solid #87a7ff;outline-offset:2px}
+@media(max-width:650px){.hero{padding:24px 16px 27px}.wrap{padding:17px 12px 95px}.intro{display:block}.part-tabs{grid-template-columns:1fr;gap:8px;margin:16px 0}.part-tabs .tab{min-height:66px;display:grid;grid-template-columns:28px 1fr;grid-template-rows:auto auto;column-gap:8px;align-items:center;padding:11px 13px}.part-tabs .tab:before{grid-row:1/3;align-self:center}.part-tabs .tab:after{grid-column:2}.tabs#tabs{display:grid;grid-template-columns:1fr;gap:8px}.tabs#tabs .tab{text-align:left;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:13px 14px}.tabs#tabs .tab:after{content:"›";font-size:1.3rem;color:inherit}.chapter,.panel,.student{border-radius:16px;padding:15px}.opts{grid-template-columns:1fr}.mcq{padding:14px}.opt{padding:12px}.scorebox{bottom:7px;flex-direction:column;align-items:stretch;padding:11px}.scorebox .btn{width:100%}.hero:after{right:-140px}.student-answer{min-height:90px}}
+@media(min-width:651px){.tabs#tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.tabs#tabs .tab{min-height:78px;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:10px}.tabs#tabs .tab:after{content:"›";font-size:1.25rem}.tabs#tabs .tab.active{background:#edf2ff;color:#2349b4;border-color:#a9bcf7;box-shadow:none}}
 
-<section id="unit" class="panel">
-<div class="topbar"><button class="back" onclick="goHome()">← Home</button><h2 id="unitTitle"></h2></div>
-<div class="options">
-<button class="practice-option" onclick="startMCQ()">📝 MCQ Practice<br><span class="small">All 25 questions</span></button>
-<button class="practice-option" onclick="showDesc()">📚 Descriptive Practice<br><span class="small">10 questions</span></button>
-</div>
-</section>
-
-<section id="mcq" class="panel">
-<div class="topbar"><button class="back" onclick="backToUnit()">← Unit</button><h2 id="mcqTitle"></h2></div>
-<div class="progress"><span id="bar"></span></div>
-<div class="card">
-<div class="small" id="qCount"></div>
-<div class="question" id="question"></div>
-<div class="answers" id="answers"></div>
-<div class="feedback" id="feedback"></div>
-<div class="controls">
-<button class="secondary" onclick="backToUnit()">Exit</button>
-<button class="next" id="nextBtn" onclick="nextQuestion()" disabled>Next →</button>
-</div>
-</div>
-</section>
-
-<section id="desc" class="panel">
-<div class="topbar"><button class="back" onclick="backToUnit()">← Unit</button><h2 id="descTitle"></h2></div>
-<div class="card">
-<p class="small">Write your answers in your notebook.</p>
-<div class="desc-list" id="descList"></div>
-</div>
-</section>
-</div>
-
+</style></head>
+<body><header class="hero"><div class="hero-inner"><div class="eyebrow"><span class="eyebrow-dot"></span> CLASS IX · INFORMATION TECHNOLOGY (402)</div><h1>Practice Hub</h1><p>Choose a chapter, practise questions, and check your understanding with sample answers.</p></div></header>
+<main class="wrap"><div class="intro"><div><div class="hub-label">Your learning space</div><h2>Select a chapter</h2><p class="note">Each chapter has three separate practice sections.</p></div></div>
+<div class="tabs" id="tabs"></div><div id="chapters"></div><div class="scorebox"><span id="scoreText">MCQ Score: 0 / 45</span><button class="btn secondary" onclick="resetAnswers()">Reset MCQs</button></div><p class="foot">Practice material for learning and revision. Attempt written questions before opening the sample answers.</p></main>
 <script>
-const units = {"Communication Skills": {"mcq": [{"q": "The word “communication” comes from the Latin word:", "options": ["Communicate", "Communicare", "Communication", "Communis"], "answer": 1}, {"q": "Which of the following is not a main type of communication?", "options": ["Verbal", "Non-verbal", "Visual", "Physical"], "answer": 3}, {"q": "The person who begins the communication is called the:", "options": ["Receiver", "Sender", "Channel", "Audience"], "answer": 1}, {"q": "The means through which information is sent is called:", "options": ["Message", "Feedback", "Channel", "Receiver"], "answer": 2}, {"q": "Which of the following is a factor that influences communication?", "options": ["Language", "Prejudice", "Culture", "All of these"], "answer": 3}, {"q": "Which factor should be considered while choosing the right method of communication?", "options": ["Target audience", "Cost", "Urgency", "All of these"], "answer": 3}, {"q": "Which of the following is one of the 7 Cs of communication?", "options": ["Creative", "Clear", "Casual", "Colourful"], "answer": 1}, {"q": "“Use simple language and include only what is necessary” refers to:", "options": ["Concrete", "Complete", "Concise", "Courteous"], "answer": 2}, {"q": "Which “C” means using correct facts, spelling, grammar and language?", "options": ["Correct", "Clear", "Concrete", "Coherent"], "answer": 0}, {"q": "Communication between two people is called:", "options": ["Public Communication", "Small Group Communication", "Interpersonal Communication", "Visual Communication"], "answer": 2}, {"q": "Which is an example of written communication?", "options": ["Telephone conversation", "Email", "Face-to-face conversation", "Speech"], "answer": 1}, {"q": "Public communication takes place when:", "options": ["Two people communicate", "One person addresses a large group", "A person writes a letter", "Two friends chat"], "answer": 1}, {"q": "Which is an advantage of verbal communication?", "options": ["Language barriers", "Cultural differences", "Quick feedback", "Misunderstanding"], "answer": 2}, {"q": "The 3Ps method for becoming a confident public speaker includes:", "options": ["Prepare, Practice, Perform", "Plan, Present, Publish", "Prepare, Plan, Publish", "Practice, Perform, Publish"], "answer": 0}, {"q": "Communication without using words is called:", "options": ["Verbal communication", "Non-verbal communication", "Written communication", "Public communication"], "answer": 1}, {"q": "Which of the following is a type of non-verbal communication?", "options": ["Facial expression", "Email", "Letter", "Article"], "answer": 0}, {"q": "Tone, pitch, speed and volume are features of:", "options": ["Posture", "Gestures", "Paralanguage", "Space"], "answer": 2}, {"q": "Which of the following is an example of visual communication?", "options": ["Danger warning sign", "Telephone call", "Email", "Conversation"], "answer": 0}, {"q": "The response given by the receiver after receiving a message is called:", "options": ["Channel", "Feedback", "Message", "Transmission"], "answer": 1}, {"q": "Which of the following is not one of the three main types of feedback given in the notes?", "options": ["Positive Feedback", "Negative Feedback", "No Feedback", "Neutral Feedback"], "answer": 3}, {"q": "Good feedback should be:", "options": ["Specific", "Timely", "Helpful", "All of these"], "answer": 3}, {"q": "Noise, distance and poor network connection are examples of:", "options": ["Cultural barriers", "Physical barriers", "Linguistic barriers", "Interpersonal barriers"], "answer": 1}, {"q": "Which part of speech is used in place of a noun?", "options": ["Adjective", "Pronoun", "Adverb", "Preposition"], "answer": 1}, {"q": "In the sentence “Riya reads a book.”, “a book” is the:", "options": ["Subject", "Verb", "Direct Object", "Indirect Object"], "answer": 2}, {"q": "A group of related sentences developing a particular idea is called a:", "options": ["Paragraph", "Sentence", "Clause", "Phrase"], "answer": 0}], "desc": ["What is communication? Explain the three main types of communication.", "Explain the elements of the communication cycle.", "What is effective communication? Explain the 7 Cs of effective communication.", "What is verbal communication? Explain its different forms with examples.", "What is non-verbal communication? Explain any five types of non-verbal communication.", "What is feedback? Explain the characteristics of good feedback.", "Explain the major barriers to effective communication.", "What are written skills? Write any four ways to improve writing skills.", "Explain the eight traditional parts of speech with suitable examples.", "What are the main parts of a sentence? Explain subject, verb, direct object and indirect object with examples."]}, "ICT Skills": {"mcq": [{"q": "A computer system is a programmable electronic device that:", "options": ["Only stores data", "Accepts data, processes it, stores it and produces output", "Only displays information", "Only performs calculations"], "answer": 1}, {"q": "Which of the following is not a primary component of a computer system?", "options": ["Input Unit", "CPU", "Output Unit", "Internet"], "answer": 3}, {"q": "The CPU is often called the:", "options": ["Heart of the computer", "Brain of the computer", "Eye of the computer", "Memory of the computer"], "answer": 1}, {"q": "Which part of the CPU performs arithmetic and logical operations?", "options": ["CU", "ALU", "Memory Unit", "Input Unit"], "answer": 1}, {"q": "RAM is a type of:", "options": ["Non-volatile memory", "Volatile memory", "Permanent storage", "Optical memory"], "answer": 1}, {"q": "What happens to the contents of RAM when the computer is switched off?", "options": ["They are generally lost", "They are permanently saved", "They are transferred to ROM", "They are printed"], "answer": 0}, {"q": "ROM is called non-volatile because:", "options": ["It cannot store instructions", "Its contents are retained when power is switched off", "It stores only temporary data", "It works only with the Internet"], "answer": 1}, {"q": "Which of the following is a storage device?", "options": ["Keyboard", "Monitor", "USB flash drive", "Mouse"], "answer": 2}, {"q": "How many bits make one byte?", "options": ["2", "4", "8", "16"], "answer": 2}, {"q": "1024 MB is equal to:", "options": ["1 KB", "1 GB", "1 TB", "1 Byte"], "answer": 1}, {"q": "USB stands for:", "options": ["Universal System Bus", "Universal Serial Bus", "United Serial Bus", "Universal Storage Bus"], "answer": 1}, {"q": "Which port is commonly used to connect a computer to a network using an Ethernet cable?", "options": ["Audio Port", "USB Port", "Ethernet Port", "Display Port"], "answer": 2}, {"q": "Which of the following is an example of a display port/interface mentioned in the notes?", "options": ["HDMI", "USB", "Ethernet", "Audio"], "answer": 0}, {"q": "The physical parts of a computer that can be seen and touched are called:", "options": ["Software", "Hardware", "Programs", "Data"], "answer": 1}, {"q": "Which of the following is an example of software?", "options": ["Keyboard", "Monitor", "Operating System", "Printer"], "answer": 2}, {"q": "Which process does the computer commonly perform before loading the Operating System?", "options": ["Formatting", "POST", "Printing", "Browsing"], "answer": 1}, {"q": "Which keyboard shortcut is used to copy selected content?", "options": ["Ctrl + X", "Ctrl + C", "Ctrl + V", "Ctrl + Z"], "answer": 1}, {"q": "Which shortcut is used to save a file?", "options": ["Ctrl + S", "Ctrl + P", "Ctrl + O", "Ctrl + N"], "answer": 0}, {"q": "Which mouse action usually opens a file or folder?", "options": ["Hover", "Right-click", "Double-click", "Drag"], "answer": 2}, {"q": "The file extension .jpg generally indicates a:", "options": ["Text file", "Image file", "Audio file", "Video file"], "answer": 1}, {"q": "The Internet is:", "options": ["A single computer", "A global network of interconnected computer networks and devices", "A type of software", "A storage device"], "answer": 1}, {"q": "Which of the following is a wireless connection?", "options": ["Ethernet cable", "Fibre-optic cable", "Wi-Fi", "Coaxial cable"], "answer": 2}, {"q": "Bandwidth refers to:", "options": ["The physical size of a computer", "The maximum amount of data that can be transmitted over a network in a given time", "The storage capacity of RAM", "The number of files in a folder"], "answer": 1}, {"q": "Which of the following is used to access and view web pages?", "options": ["Web browser", "Keyboard", "Printer", "Scanner"], "answer": 0}, {"q": "In an e-mail address, the @ symbol separates:", "options": ["File name and extension", "Local part and domain", "Username and password", "Website and browser"], "answer": 1}], "desc": ["What is a computer system? Explain its three primary components.", "What is CPU? Explain its three main parts.", "Differentiate between RAM and ROM.", "What is a storage device? Explain the different units of computer memory.", "What are ports and connections? Explain any four types of ports.", "Differentiate between hardware and software with suitable examples.", "What is the Internet? Explain any five common uses of the Internet.", "What is the World Wide Web? Explain web page, URL, hyperlink and web browser.", "Write shortcuts for cut, copy, paste, left alignment, right alignment, justify alignment and center alignment."]}, "Digital Documentation": {"mcq": [{"q": "A word processor is a software application used to:", "options": ["Create and format documents", "Play games only", "Browse the Internet only", "Store hardware"], "answer": 0}, {"q": "Which of the following is a word processor?", "options": ["LibreOffice Writer", "LibreOffice Calc", "LibreOffice Impress", "LibreOffice Base"], "answer": 0}, {"q": "Which feature automatically checks spelling mistakes in a document?", "options": ["Mail Merge", "Spell Check", "Word Wrap", "AutoText"], "answer": 1}, {"q": "Which bar displays the name of the application and active document?", "options": ["Status Bar", "Title Bar", "Ruler Bar", "Scroll Bar"], "answer": 1}, {"q": "Which bar is used to set tab stops, margins and indents?", "options": ["Status Bar", "Menu Bar", "Ruler Bar", "Title Bar"], "answer": 2}, {"q": "The Status Bar can display:", "options": ["Page number and word count", "Only font size", "Only margins", "Only images"], "answer": 0}, {"q": "Which view shows a document approximately as it will appear when printed?", "options": ["Web Layout", "Print Layout", "Full Screen", "Outline View"], "answer": 1}, {"q": "In Full Screen view:", "options": ["Only the ruler is displayed", "Toolbars and sidebar are not displayed", "Only the status bar is displayed", "The document cannot be read"], "answer": 1}, {"q": "The distance between the text and the paper's edges is called:", "options": ["Indent", "Margin", "Spacing", "Alignment"], "answer": 1}, {"q": "Which of the following is a type of horizontal alignment?", "options": ["Middle", "Top", "Justified", "Bottom"], "answer": 2}, {"q": "A page that is taller than it is wide has:", "options": ["Landscape orientation", "Portrait orientation", "Horizontal orientation", "Square orientation"], "answer": 1}, {"q": "LibreOffice is:", "options": ["A web browser", "A free and open-source office productivity suite", "An operating system", "An antivirus program"], "answer": 1}, {"q": "To select a single word in Writer, you can:", "options": ["Single-click it", "Double-click it", "Triple-click it", "Press Ctrl + A"], "answer": 1}, {"q": "Which shortcut selects the entire document?", "options": ["Ctrl + C", "Ctrl + S", "Ctrl + A", "Ctrl + X"], "answer": 2}, {"q": "Which of the following is a character formatting option?", "options": ["Font size", "Page margin", "Page orientation", "Page border"], "answer": 0}, {"q": "What is word wrapping?", "options": ["Moving text automatically to the next line when it reaches the margin", "Changing the font", "Deleting a paragraph", "Inserting a table"], "answer": 0}, {"q": "The text or graphics placed at the top of each page are called:", "options": ["Footer", "Header", "Margin", "Indent"], "answer": 1}, {"q": "Which shortcut is used to undo an action?", "options": ["Ctrl + Y", "Ctrl + Z", "Ctrl + X", "Ctrl + U"], "answer": 1}, {"q": "Which feature is used to search for text and replace it with other text?", "options": ["AutoText", "Find & Replace", "Thesaurus", "Mail Merge"], "answer": 1}, {"q": "The Clipboard is a temporary storage area for:", "options": ["Only images", "Cut or copied text and graphics", "Only deleted files", "Page margins"], "answer": 1}, {"q": "The Thesaurus helps users to find:", "options": ["File extensions", "Synonyms and related words", "Page numbers", "Tables"], "answer": 1}, {"q": "Which feature automatically corrects certain common typing and spelling mistakes?", "options": ["AutoCorrect", "AutoText", "Word Wrap", "Mail Merge"], "answer": 0}, {"q": "Which shortcut is used to insert an AutoText entry after typing its shortcut?", "options": ["F1", "F3", "F5", "F12"], "answer": 1}, {"q": "Which of the following correctly describes a table?", "options": ["A collection of only paragraphs", "An arrangement of rows and columns", "A type of page style", "A formatting toolbar"], "answer": 1}, {"q": "Mail Merge is used to:", "options": ["Create drawings", "Send the same document to multiple persons with different addresses", "Correct spelling mistakes", "Change page orientation"], "answer": 1}], "desc": ["What is a word processor? Write any five features of a word processor.", "Explain the major parts of the LibreOffice Writer window.", "Explain the different document views available in Writer.", "What is margin? Explain the four types of margins in a document.", "What is text alignment? Explain the four types of horizontal alignment.", "Differentiate between Portrait and Landscape page orientation. Explain Page Style.", "What is word wrapping and indentation? Explain both.", "Explain Find & Replace and Clipboard features in LibreOffice Writer.", "What are Superscript and Subscript? Give suitable examples. Also explain AutoCorrect and AutoText.", "What is Mail Merge? Explain the two documents required to create a Mail Merge document."]}, "Self-Management": {"mcq": [{"q": "Self-management refers to the ability to control one’s:", "options": ["Friends and family", "Emotions, behaviour and thoughts", "School and teachers", "Environment only"], "answer": 1}, {"q": "Which of the following is a self-management skill?", "options": ["Time Management", "Goal Setting", "Problem Solving", "All of these"], "answer": 3}, {"q": "Knowing your values, likes, dislikes, strengths and weaknesses is called:", "options": ["Self-confidence", "Self-awareness", "Self-control", "Self-motivation"], "answer": 1}, {"q": "Which skill means believing in yourself and taking risks?", "options": ["Self-confidence", "Self-awareness", "Teamwork", "Time management"], "answer": 0}, {"q": "Doing tasks on your own without external motivation is called:", "options": ["Self-control", "Self-motivation", "Positive thinking", "Teamwork"], "answer": 1}, {"q": "The ability to control your behaviour and emotions is:", "options": ["Self-awareness", "Self-confidence", "Self-control", "Goal setting"], "answer": 2}, {"q": "Working actively with people to accomplish a shared goal is known as:", "options": ["Teamwork", "Self-awareness", "Grooming", "Self-motivation"], "answer": 0}, {"q": "Achieving a goal and accomplishing a task on time refers to:", "options": ["Goal setting", "Time management", "Self-control", "Problem solving"], "answer": 1}, {"q": "Planning a concrete goal to accomplish it within a given time is:", "options": ["Self-awareness", "Goal setting", "Teamwork", "Personal hygiene"], "answer": 1}, {"q": "Self-awareness means knowing:", "options": ["What do others think?", "Who am I?", "Where do I live?", "What should I buy?"], "answer": 1}, {"q": "Which of the following can help identify your strengths?", "options": ["Thinking about what you do well", "Thinking about what you are always good at", "Considering what others appreciate about you", "All of these"], "answer": 3}, {"q": "A weakness can be identified by considering:", "options": ["Areas where you struggle", "Feedback from others", "Both a and b", "Neither a nor b"], "answer": 2}, {"q": "Feedback about weaknesses should always be taken:", "options": ["Negatively", "Personally", "Positively", "Angrily"], "answer": 2}, {"q": "Interest refers to:", "options": ["Work you feel happy doing", "Work you are forced to do", "Work assigned by others only", "Work you cannot perform"], "answer": 0}, {"q": "The natural or gifted capability to perform a task well is called:", "options": ["Interest", "Ability", "Motivation", "Confidence"], "answer": 1}, {"q": "Self-confidence is a sense of trusting:", "options": ["Other people", "Your ability and yourself", "Your surroundings", "Your luck"], "answer": 1}, {"q": "Self-confidence can be developed through:", "options": ["Changing attitude and practice", "Avoiding challenges", "Ignoring feedback", "Giving up after failure"], "answer": 0}, {"q": "Which of the following is a quality of a self-confident person?", "options": ["Self-belief", "Hard work", "Positive attitude", "All of these"], "answer": 3}, {"q": "A self-confident person should learn from:", "options": ["Failure", "Fear", "Anger", "Complaints"], "answer": 0}, {"q": "Positive thinking requires a person to:", "options": ["Focus only on problems", "Look at good things and patiently work towards improvement", "Avoid difficult situations", "Ignore mistakes"], "answer": 1}, {"q": "Which of the following is a result of positive thinking?", "options": ["Overcoming challenges", "Feeling energetic", "Getting better at work", "All of these"], "answer": 3}, {"q": "Personal hygiene is the practice of:", "options": ["Keeping ourselves clean", "Dressing expensively", "Avoiding people", "Working continuously"], "answer": 0}, {"q": "Grooming means:", "options": ["Making yourself neat, tidy and clean", "Completing homework", "Managing time", "Setting goals"], "answer": 0}, {"q": "In the SMILE method, the letter L stands for:", "options": ["Listen", "Learn", "Lead", "Like"], "answer": 1}, {"q": "In the SMILE method, E stands for:", "options": ["Enjoy", "Encourage", "Express", "Evaluate"], "answer": 2}], "desc": ["What is self-management? Explain any five self-management skills.", "What is self-awareness? What are the different things included in self-awareness?", "How can you identify your strengths and weaknesses?", "Differentiate between Interest and Ability.", "What is self-confidence? How can self-confidence be developed?", "Explain any four qualities of a self-confident person.", "What is positive thinking? Explain any four benefits of positive thinking.", "What is personal hygiene? Why is it important?", "What is grooming? Explain why dressing and grooming are important.", "Explain the SMILE method for becoming a positive thinker."]}};
-let currentUnit="", qIndex=0, score=0, answered=false;
-
-function show(id){
-  document.querySelectorAll(".panel").forEach(x=>x.classList.remove("active"));
-  document.getElementById(id).classList.add("active");
-}
-function goHome(){show("home")}
-function selectUnit(name){
-  currentUnit=name;
-  document.getElementById("unitTitle").textContent=name;
-  show("unit");
-}
-function backToUnit(){
-  document.getElementById("unitTitle").textContent=currentUnit;
-  show("unit");
-}
-function renderUnits(){
-  const grid=document.getElementById("unitGrid");
-  grid.innerHTML="";
-  Object.keys(units).forEach((u,i)=>{
-    const b=document.createElement("button");
-    b.className="unit-btn";
-    b.textContent=(i+1)+". "+u;
-    b.onclick=()=>selectUnit(u);
-    grid.appendChild(b);
-  });
-}
-function startMCQ(){
-  qIndex=0; score=0;
-  document.getElementById("nextBtn").textContent="Next →";
-  document.getElementById("nextBtn").onclick=nextQuestion;
-  show("mcq");
-  document.getElementById("mcqTitle").textContent=currentUnit+" – MCQ Practice";
-  renderQuestion();
-}
-function renderQuestion(){
-  const q=units[currentUnit].mcq[qIndex];
-  answered=false;
-  document.getElementById("qCount").textContent="Question "+(qIndex+1)+" of "+units[currentUnit].mcq.length;
-  document.getElementById("question").textContent=q.q;
-  document.getElementById("bar").style.width=(qIndex/units[currentUnit].mcq.length*100)+"%";
-  document.getElementById("feedback").textContent="";
-  document.getElementById("nextBtn").disabled=true;
-
-  const box=document.getElementById("answers");
-  box.innerHTML="";
-  q.options.forEach((a,i)=>{
-    const b=document.createElement("button");
-    b.className="answer";
-    b.textContent=String.fromCharCode(65+i)+". "+a;
-    b.onclick=()=>checkAnswer(b,i);
-    box.appendChild(b);
-  });
-}
-function checkAnswer(btn,choice){
-  if(answered)return;
-  answered=true;
-  const q=units[currentUnit].mcq[qIndex];
-  document.querySelectorAll(".answer").forEach((b,i)=>{
-    if(i===q.answer)b.classList.add("correct");
-  });
-  const fb=document.getElementById("feedback");
-  if(choice===q.answer){
-    score++;
-    fb.textContent="✓ Correct!";
-    fb.style.color="#16834b";
-  }else{
-    btn.classList.add("wrong");
-    fb.textContent="✗ Incorrect. Correct answer: "+String.fromCharCode(65+q.answer)+".";
-    fb.style.color="#d43b3b";
+const chapters=[
+{title:'Unit 4: Electronic Spreadsheet (LibreOffice Calc)',short:'Calc',mcq:[
+['What is an electronic spreadsheet mainly used for?',['Editing videos','Managing and analysing data','Creating animations','Browsing websites'],1],
+['What is the default file extension of a LibreOffice Calc workbook?',['.odp','.odt','.ods','.ppt'],2],
+['A cell is formed by the intersection of a…',['file and folder','row and column','sheet and workbook','chart and table'],1],
+['Which of these is a valid cell address?',['15B','B-15','B15','15:B'],2],
+['Which part displays the address of the active cell?',['Name Box','Status Bar','Title Bar','Sheet Tab'],0],
+['Which symbol usually begins a formula in Calc?',['#','@','=','&'],2],
+['Which function adds values in a range?',['COUNT','SUM','MAX','AVERAGE'],1],
+['Which function calculates the arithmetic mean?',['AVERAGE','MIN','SUM','COUNT'],0],
+['What does the Fill Handle help users do?',['Delete a workbook','Auto-fill series or copy formulas','Change file type','Print a chart'],1],
+['Which reference remains fixed when a formula is copied?',['A1','$A$1','A$1','A1:B2'],1],
+['In the reference $A1, what is fixed?',['Row 1','Column A','Both row and column','Neither row nor column'],1],
+['Which shortcut moves the active cell to A1?',['Ctrl + End','Ctrl + Home','Ctrl + S','Ctrl + P'],1],
+['Which chart is often suitable for comparing categories?',['Column chart','Only a pie chart','Only a line chart','No chart'],0],
+['What does sorting data do?',['Arranges data in a chosen order','Adds animation','Locks all cells','Creates a new workbook'],0],
+['What is a workbook?',['A single cell','A collection of worksheets','A formula only','A chart title'],1]
+],short:[
+['Define an electronic spreadsheet and write any two uses.','An electronic spreadsheet is a computer application that organises data in rows and columns and helps calculate and analyse it. Uses: maintaining accounts and recording students’ marks.'],
+['Differentiate between a row and a column.','A row is a horizontal set of cells identified by numbers. A column is a vertical set of cells identified by letters.'],
+['What is a cell address? Give two examples.','A cell address identifies a cell using its column letter followed by its row number. Examples: A1 and C15.'],
+['What is the difference between a worksheet and a workbook?','A worksheet is one grid of rows and columns. A workbook is a file containing one or more worksheets.'],
+['What is the Fill Handle? Mention two uses.','The Fill Handle is the small square at the bottom-right of a selected cell. It can fill a series and copy formulas into adjacent cells.'],
+['Explain relative and absolute cell references with examples.','A relative reference such as A1 changes when copied. An absolute reference such as $A$1 keeps both the column and row fixed.'],
+['Name any two spreadsheet functions and state their uses.','SUM adds numbers in a range. AVERAGE calculates the arithmetic mean of the selected values.']
+],long:[
+['Explain the main parts of the Calc window.','The Title Bar displays the document name. The Menu Bar contains commands. The Name Box shows the active cell address. The Input Line/Formula Bar displays or edits cell contents. Sheet Tabs help switch between sheets. The Status Bar shows information such as zoom and selection calculations.'],
+['Explain relative, mixed and absolute cell references with examples.','Relative reference (A1): row and column may change when copied. Mixed reference ($A1 or A$1): either the column or row is fixed. Absolute reference ($A$1): both row and column are fixed using dollar signs.'],
+['Describe the steps to create a simple formula in Calc.','Select the cell where the result is required. Type = to begin the formula. Enter cell references and operators, for example =B2+C2. Press Enter to calculate the result. Check the formula and copy it with the Fill Handle if needed.'],
+['What are functions? Explain SUM, AVERAGE and COUNT.','Functions are predefined formulas that perform calculations. SUM adds numeric values. AVERAGE returns their arithmetic mean. COUNT counts cells containing numeric values in the selected range.'],
+['Why are charts useful? Name three chart types.','Charts present numerical data visually, making comparisons and trends easier to understand. Column/bar charts compare categories, line charts show trends over time, and pie charts show parts of a whole.'],
+['Explain how sorting and filtering differ.','Sorting rearranges records into a chosen order, such as A–Z or smallest to largest. Filtering temporarily displays only records that meet selected conditions while hiding the others from view.'],
+['A teacher has marks in cells B2 to B31. Explain how a spreadsheet can help calculate and present results.','A formula or SUM/AVERAGE function can calculate totals or average marks. MAX and MIN can identify highest and lowest values. Sorting can arrange marks, filtering can show selected students, and a chart can present comparisons visually.']
+]},
+{title:'Unit 5: Digital Presentation (LibreOffice Impress)',short:'Impress',mcq:[
+['LibreOffice Impress is mainly used to create…',['spreadsheets','digital presentations','databases','audio drivers'],1],
+['What is the default file extension of Impress?',['.ods','.odt','.odp','.xlsx'],2],
+['What is a slide?',['A page or screen in a presentation','A spreadsheet formula','A printer setting','A folder'],0],
+['Which key starts a slide show from the beginning?',['F2','F5','F7','Esc'],1],
+['Which shortcut inserts a new slide in Impress?',['Ctrl + M','Ctrl + P','Ctrl + End','Alt + F4'],0],
+['Which key exits a running slide show?',['Tab','Shift','Esc','F1'],2],
+['Which panel shows miniature slide thumbnails?',['Slide Pane','Status Bar','Name Box','Formula Bar'],0],
+['What is a slide layout?',['Arrangement of content placeholders','A file extension','An audio format','A type of printer'],0],
+['What is the purpose of Slide Master?',['Apply consistent design to slides','Calculate totals','Check spelling only','Compress a video'],0],
+['A transition is an effect that appears…',['between slides','only while typing','in a spreadsheet cell','when saving a file'],0],
+['Animations are generally applied to…',['objects or content on a slide','the file extension','worksheet rows','the computer desktop'],0],
+['Which shortcut saves a presentation?',['Ctrl + S','Ctrl + M','Ctrl + W','Shift + F5'],0],
+['Which shortcut starts the slide show from the current slide?',['F5','Shift + F5','Ctrl + Q','F1'],1],
+['Why should text and graphics on slides be limited?',['To keep slides clear and readable','To increase file errors','To hide the main idea','To make every slide identical'],0],
+['Which option can create a non-editable PDF copy?',['Export as PDF','Duplicate Slide','Slide Sorter','Group Objects'],0]
+],short:[
+['Define a digital presentation.','A digital presentation communicates information, ideas or concepts using presentation software and a sequence of slides.'],
+['What is a slide? What is a slide show?','A slide is one page or screen of a presentation. A slide show is the sequential display of the presentation’s slides.'],
+['Write any four elements that can be included in a presentation.','A presentation may include text, lists, tables, images/graphics, audio, video, animations and transitions. Any four are acceptable.'],
+['Differentiate between animation and transition.','Animation is an effect applied to an object or content on a slide. A transition is the visual effect used when moving from one slide to another.'],
+['What is Slide Master?','Slide Master controls common design features such as background, fonts, bullet styles and logos so that slides have a consistent appearance.'],
+['Write the shortcuts for saving, starting a slide show and inserting a new slide.','Save: Ctrl + S. Start slide show from first slide: F5. Insert a new slide: Ctrl + M.'],
+['Mention any four characteristics of an effective presentation.','Use readable text, concise content, correct grammar, suitable colours and contrast, balanced graphics, and restrained animations. Any four are acceptable.']
+],long:[
+['Explain the main parts of the LibreOffice Impress window.','The Title Bar displays the file name. The Menu Bar contains commands. The Slide Pane shows slide thumbnails. The Workspace is where slides are edited. The Sidebar provides layouts, master pages, animations and transitions. The Status Bar shows slide information and zoom controls.'],
+['Describe the steps to create and save a presentation.','Open LibreOffice Impress and create a new presentation or choose a template. Add slides using Ctrl + M. Select suitable layouts and insert text or media. Review the content and design. Save using Ctrl + S and provide a file name; the default format is .odp.'],
+['Explain Slide Master and give its benefits.','Slide Master controls shared slide-design elements such as background, fonts, bullets and logos. It saves time, helps apply changes consistently, and gives the presentation a uniform professional appearance.'],
+['Differentiate between animation and slide transition, with examples.','Animation affects an object or content on a slide, such as making a heading appear. A transition affects the change from one slide to another, such as Fade or Wipe. Both should be used carefully to avoid distracting the audience.'],
+['Write the steps to run a slide show and exit it.','Press F5 to start from the first slide, or Shift + F5 to start from the current slide. Move through the slides using the navigation keys or mouse. Press Esc to exit the slide show.'],
+['List guidelines for designing an effective presentation.','Keep text concise and readable; use suitable font sizes; proofread grammar and spelling; maintain good colour contrast; use relevant graphics without clutter; and use animations or media only when they support the message.'],
+['A student’s slides have tiny text, many colours and too many animations. Suggest improvements.','Increase font size and use clear fonts. Reduce each slide to key points. Use a consistent colour scheme with good contrast. Remove unnecessary graphics and animations. Proofread the text and use a simple transition style to keep attention on the message.']
+]},
+{title:'Unit 4: Entrepreneurship Skills',short:'Entrepreneurship',mcq:[
+['Who is an entrepreneur?',['A person who only buys goods for personal use','A person who identifies opportunities and takes calculated business risks','Every person who receives a salary','A person who never changes a plan'],1],
+['What is entrepreneurship?',['The process of developing and running a business through innovation','Only working for a fixed salary','Only purchasing household items','A type of spreadsheet'],0],
+['An opportunity in business is…',['a gap between customer needs and what is available','a guaranteed profit','a type of employee leave','a computer shortcut'],0],
+['Innovation means…',['adding value through new or improved ideas','copying without change in every case','avoiding customer feedback','stopping production'],0],
+['Which is a quality of a successful entrepreneur?',['Perseverance','Giving up immediately','Ignoring customers','Avoiding all decisions'],0],
+['Which is an example of a product business?',['A bakery selling bread','A teacher providing lessons','A plumber repairing pipes','A coach teaching cricket'],0],
+['Which is an example of a service business?',['A shop selling shoes','A jewellery store','A hair salon','A shop selling notebooks'],2],
+['A business selling sports equipment and providing coaching is…',['product-only','service-only','hybrid','not a business'],2],
+['A wage earner generally…',['works for another person or organisation for wages or salary','owns every business they work in','always bears all business risk','never follows instructions'],0],
+['Which is a possible benefit of entrepreneurship to society?',['Job creation','Fewer choices for customers','No innovation','Stopping economic activity'],0],
+['What does grit mean?',['Not giving up and continuing to try','Avoiding hard work','Getting angry quickly','Refusing to learn'],0],
+['Why should entrepreneurs understand customer needs?',['To improve products or services and satisfy customers','To avoid all feedback','To stop sales','To guarantee that competitors disappear'],0],
+['Which of these is one step in entrepreneurship development?',['Understanding customer needs','Ignoring the market','Avoiding the business idea','Stopping improvements'],0],
+['Profit is generally…',['the amount left when costs are subtracted from revenue','the total cost only','the number of employees','the business location'],0],
+['Which statement about entrepreneurship is most accurate?',['It involves initiative and calculated risk','It guarantees success in every case','It requires no planning','It never involves customer needs'],0]
+],short:[
+['Define entrepreneur and entrepreneurship.','An entrepreneur identifies an opportunity and takes calculated risks to start or improve a business. Entrepreneurship is the process of planning, launching and running a business through innovation to meet customer needs.'],
+['What is innovation? Give one example.','Innovation means adding value through a new or improved product, service, process or marketing idea. Example: a bakery offering online ordering and home delivery.'],
+['Write any four qualities of a successful entrepreneur.','Any four: patience, positivity, hard work, grit/perseverance, confidence, creativity, willingness to learn from trial and error.'],
+['State any two benefits of entrepreneurship.','Entrepreneurship creates employment and supports economic development. It can also improve living standards, use resources effectively and increase customer choice.'],
+['Differentiate between a product business and a service business.','A product business sells physical items that can usually be seen, touched and stored. A service business performs work for customers, and the service itself cannot usually be stored.'],
+['What is a hybrid business? Give an example.','A hybrid business provides both products and services. For example, a sports academy may sell sports equipment and provide coaching.'],
+['Write the four steps of entrepreneurship development.','1. Think of a business idea. 2. Arrange money and materials. 3. Understand customer needs. 4. Improve the product or service to attract customers.']
+],long:[
+['Explain the role or importance of entrepreneurship in society.','Entrepreneurship supports economic development by creating business activity and value. It creates jobs, improves living standards, uses resources productively, encourages innovation and gives customers more choices, sometimes at competitive prices.'],
+['Differentiate between entrepreneurship and wage employment.','An entrepreneur starts or runs a business, makes business decisions, takes calculated risks and may earn profit or incur loss. A wage earner works for an employer and receives agreed wages or salary, usually with defined duties. Both may require skills, effort and responsibility.'],
+['Explain five qualities of a successful entrepreneur.','Patience helps an entrepreneur remain calm during difficulties. Positivity helps them see possibilities. Hard work supports daily tasks. Grit/perseverance helps them continue after setbacks. Confidence supports decision-making. Creativity helps develop useful ideas. Any five with explanations are acceptable.'],
+['Explain product, service and hybrid businesses with examples.','A product business sells physical goods, such as a bakery selling bread. A service business provides work or expertise, such as a hair salon or repair service. A hybrid business offers both, such as a restaurant selling food and providing catering services.'],
+['Describe the four steps of entrepreneurship development with an example.','First, identify a business idea. Second, arrange money, tools and materials. Third, find out what customers need or prefer. Fourth, improve the product or service to attract customers. For example, a student selling snacks may test flavours, arrange supplies, ask customers for feedback and improve the recipe.'],
+['How can an entrepreneur respond when customers dislike a product’s flavour?','The entrepreneur should ask customers for specific feedback, identify the flavour they prefer, test improved versions, and offer samples before producing in larger quantities. This uses customer needs and continuous improvement to make the product more attractive.'],
+['Explain risk and profit in entrepreneurship. Why is planning important?','Entrepreneurs invest time and resources and may face uncertainty, so profit is not guaranteed. Profit is revenue minus costs. Planning helps estimate expenses, understand customers, arrange resources and make informed decisions. Taking calculated rather than careless risks can reduce avoidable problems.']
+]}
+];
+let active=0,activePart='mcq';const answers={},writtenAnswers={};const tabBox=document.getElementById('tabs'),chaptersBox=document.getElementById('chapters');
+function render(){
+ tabBox.innerHTML='';
+ chapters.forEach((c,i)=>{const b=document.createElement('button');b.className='tab '+(i===active?'active':'');b.innerHTML='<span>'+c.title+'</span>';b.onclick=()=>{active=i;activePart='mcq';render()};tabBox.appendChild(b)});
+ chaptersBox.innerHTML='';
+ chapters.forEach((c,i)=>{
+  const section=document.createElement('section');section.className='chapter '+(i===active?'':'hide');
+  section.innerHTML=`<h2>${c.title}</h2><p class="sub">Choose a practice section below.</p><div class="tabs part-tabs"><button class="tab ${activePart==='mcq'?'active':''}" data-part="mcq">MCQ Practice</button><button class="tab ${activePart==='short'?'active':''}" data-part="short">2-Mark Practice</button><button class="tab ${activePart==='long'?'active':''}" data-part="long">3-Mark Practice</button></div><div class="part-content"></div>`;
+  section.querySelectorAll('[data-part]').forEach(b=>b.onclick=()=>{activePart=b.dataset.part;render()});
+  const content=section.querySelector('.part-content');
+  if(i===active){
+   if(activePart==='mcq'){
+    content.innerHTML='<p class="note">Choose one option for each question. Your answer is checked immediately.</p><div class="mcq-list"></div>';
+    const ml=content.querySelector('.mcq-list');c.mcq.forEach((q,j)=>{const el=document.createElement('div');el.className='mcq';el.innerHTML=`<h4>${j+1}. ${q[0]}</h4><div class="opts">${q[1].map((o,k)=>`<label class="opt"><input type="radio" name="mcq-${i}-${j}" value="${k}" ${answers[`${i}-${j}`]===k?'checked':''} onchange="checkMCQ(${i},${j},${k},this)"><span>${String.fromCharCode(65+k)}. ${o}</span></label>`).join('')}</div><div class="feedback" id="fb-${i}-${j}" style="color:${answers[`${i}-${j}`]===undefined?'':answers[`${i}-${j}`]===q[2]?'var(--good)':'var(--bad)'}">${answers[`${i}-${j}`]===undefined?'':answers[`${i}-${j}`]===q[2]?'✓ Correct! Well done.':'Not quite. Correct answer: '+String.fromCharCode(65+q[2])+'. '+q[1][q[2]]}</div>`;if(answers[`${i}-${j}`]!==undefined){el.querySelectorAll('.opt').forEach((o,k)=>{if(k===q[2])o.classList.add('correct');if(k===answers[`${i}-${j}`]&&k!==q[2])o.classList.add('wrong')})}ml.appendChild(el)});
+   }else{
+    const qs=(activePart==='short'?c.short:c.long).slice(0,5),mark=activePart==='short'?'2 marks':'3 marks';
+    content.innerHTML=`<p class="note">Review each question and open “Show Sample Answer” to study the model answer.</p><div class="written-list"></div>`;
+    const list=content.querySelector('.written-list');qs.forEach((q,j)=>{const d=document.createElement('article');d.className='written';d.innerHTML=`<h4>${j+1}. ${q[0]} <span class="pill">${mark}</span></h4><details><summary>Show Sample Answer</summary><div class="answer"><strong>Sample Answer:</strong> ${q[1]}</div></details>`;list.appendChild(d)});
+   }
   }
-  document.getElementById("nextBtn").disabled=false;
+  chaptersBox.appendChild(section);
+ });updateScore();
 }
-function nextQuestion(){
-  if(qIndex<units[currentUnit].mcq.length-1){
-    qIndex++;
-    renderQuestion();
-  }else{
-    document.getElementById("bar").style.width="100%";
-    document.getElementById("question").innerHTML='<div class="score"><h2>Practice Complete!</h2><p>You scored <strong>'+score+" / "+units[currentUnit].mcq.length+"</strong></p></div>";
-    document.getElementById("answers").innerHTML="";
-    document.getElementById("feedback").textContent="";
-    const btn=document.getElementById("nextBtn");
-    btn.textContent="Restart";
-    btn.disabled=false;
-    btn.onclick=startMCQ;
-  }
-}
-function showDesc(){
-  document.getElementById("descTitle").textContent=currentUnit+" – Descriptive Practice";
-  const list=document.getElementById("descList");
-  list.innerHTML="";
-  units[currentUnit].desc.forEach((q,i)=>{
-    const d=document.createElement("div");
-    d.className="desc-item";
-    d.innerHTML="<b>"+(i+1)+". "+q+"</b><span class='small'>Write your answer in complete sentences.</span>";
-    list.appendChild(d);
-  });
-  show("desc");
-}
-renderUnits();
-</script>
-</body>
-</html>
+function checkMCQ(ci,qi,choice,input){answers[`${ci}-${qi}`]=choice;const q=chapters[ci].mcq[qi],right=choice===q[2],feedback=document.getElementById(`fb-${ci}-${qi}`);input.closest('.mcq').querySelectorAll('.opt').forEach((o,k)=>{o.classList.remove('correct','wrong');if(k===q[2])o.classList.add('correct');if(k===choice&&!right)o.classList.add('wrong')});feedback.textContent=right?'✓ Correct! Well done.':'Not quite. Correct answer: '+String.fromCharCode(65+q[2])+'. '+q[1][q[2]];feedback.style.color=right?'var(--good)':'var(--bad)';updateScore()}
+function updateScore(){let got=0,total=chapters.reduce((s,c)=>s+c.mcq.length,0);chapters.forEach((c,ci)=>c.mcq.forEach((q,qi)=>{if(answers[`${ci}-${qi}`]===q[2])got++}));document.getElementById('scoreText').textContent=`MCQ Score: ${got} / ${total}`}
+function resetAnswers(){Object.keys(answers).forEach(k=>delete answers[k]);document.querySelectorAll('input[type=radio]').forEach(x=>x.checked=false);document.querySelectorAll('.feedback').forEach(x=>x.textContent='');document.querySelectorAll('.opt').forEach(x=>x.classList.remove('correct','wrong'));updateScore()}
+render();
+</script></body></html>
